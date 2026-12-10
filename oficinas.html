@@ -5,12 +5,29 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Conheça as atividades educativas do projeto Pequenos Guardiões das Águas."
+      content="Conheça as oficinas realizadas pelo projeto Pequenos Guardiões das Águas e veja os registros das atividades."
     />
     <meta name="theme-color" content="#e6f8ff" />
     <title>Oficinas | Pequenos Guardiões das Águas</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="css/style.css" />
+    <style>
+      .workshop-card-image {
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        overflow: hidden;
+        background: #e8f8fc;
+      }
+
+      .workshop-card-image img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        aspect-ratio: auto;
+        object-fit: cover;
+        object-position: center;
+      }
+    </style>
     <script src="js/main.js" defer></script>
   </head>
   <body>
@@ -24,7 +41,7 @@
         >
           <span class="brand-symbol" aria-hidden="true"></span>
           <span class="brand-text"
-            >Pequenos Guardiões <strong>das Águas</strong></span
+            >pequenos guardiões <strong>das águas</strong></span
           >
         </a>
         <button
@@ -53,11 +70,11 @@
       <section class="page-hero workshops-hero">
         <div class="container page-hero-grid">
           <div>
-            <span class="eyebrow">Aprender fazendo</span>
+            <span class="eyebrow">Atividades do projeto</span>
             <h1>Oficinas para<br /><span>descobrir, criar e cuidar!</span></h1>
             <p>
-              Brincadeiras, experiências e atividades criativas ajudam as
-              crianças a conhecer a água e a importância de preservá-la.
+              As atividades aproximam as crianças dos recursos hídricos por meio
+              de conversas, jogos, experiências, arte e contato com a natureza.
             </p>
             <div class="breadcrumb">
               <a href="index.html">Início</a><span>›</span
@@ -66,26 +83,28 @@
           </div>
           <div class="page-hero-art">
             <img
-              src="assets/oficinas/20260731_102258.jpg"
-              alt="Crianças brincando com cartões ilustrados sobre a natureza e os recursos hídricos"
-            /><span class="page-art-bubble">Aprender<br />fazendo</span>
+              src="assets/oficinas/conversa-abertura/foto-001.jpg"
+              alt="Registro fotográfico de uma atividade do projeto"
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="page-art-bubble">Aprender<br />fazendo</span>
           </div>
         </div>
       </section>
       <section class="section workshops-list-section">
         <div class="container">
           <div class="section-heading">
-            <span class="eyebrow">Atividades do projeto</span>
-            <h2>Escolha uma oficina<br /><span>e venha descobrir!</span></h2>
+            <span class="eyebrow">Registros das atividades</span>
+            <h2>
+              Conheça as oficinas<br /><span>dos pequenos guardiões!</span>
+            </h2>
             <p>
-              Conheça as atividades educativas do projeto e veja as imagens de
-              cada oficina.
+              Selecione uma atividade para conhecer sua descrição e visualizar
+              as fotografias.
             </p>
           </div>
           <div class="workshops-grid">
-
-
-
             <a
               class="workshop-card"
               href="oficinas/oficina-abertura.html"
@@ -93,26 +112,117 @@
             >
               <div class="workshop-card-image">
                 <img
-                  src="assets/oficinas/20260731_092048.jpg"
-                  alt="Ilustração da oficina: Conversa de abertura sobre a água"
+                  src="assets/oficinas/conversa-abertura/foto-001.jpg"
+                  alt="Registro fotográfico da oficina: Conversa de abertura sobre a água"
+                  loading="lazy"
+                  decoding="async"
                 />
               </div>
               <div class="workshop-card-body">
-                <h2>Vamos conversar sobre a água?</h2>
+                <h2>Conversa de abertura sobre a água</h2>
                 <p>
-                  Um primeiro encontro para apresentar o tema e despertar a
-                  curiosidade.
+                  Uma conversa inicial para descobrir por que a água é tão
+                  importante para a vida.
+                </p>
+                <span class="workshop-read"
+                  >Ver oficina <span aria-hidden="true">→</span></span
+                >
+              </div> </a
+            ><a
+              class="workshop-card"
+              href="oficinas/oficina-memoria.html"
+              aria-label="Ver oficina: Jogo da memória e aprendizagem juntos"
+            >
+              <div class="workshop-card-image">
+                <img
+                  src="assets/oficinas/jogo-memoria-animais-aquaticos/foto-001.jpg"
+                  alt="Registro fotográfico da oficina: Jogo da memória e aprendizagem juntos"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="workshop-card-body">
+                <h2>Jogo da memória e aprendizagem juntos</h2>
+                <p>
+                  Aprender sobre os animais aquáticos brincando, desenvolvendo
+                  carinho e consciência sobre sua importância para a natureza.
+                </p>
+                <span class="workshop-read"
+                  >Ver oficina <span aria-hidden="true">→</span></span
+                >
+              </div> </a
+            ><a
+              class="workshop-card"
+              href="oficinas/oficina-ciclo-agua.html"
+              aria-label="Ver oficina: Descobrindo o ciclo da água"
+            >
+              <div class="workshop-card-image">
+                <img
+                  src="assets/oficinas/ciclo-da-agua/foto-001.jpg"
+                  alt="Registro fotográfico da oficina: Descobrindo o ciclo da água"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="workshop-card-body">
+                <h2>Descobrindo o ciclo da água</h2>
+                <p>
+                  Entender como a água se movimenta na natureza e por que esse
+                  processo é essencial para a vida.
+                </p>
+                <span class="workshop-read"
+                  >Ver oficina <span aria-hidden="true">→</span></span
+                >
+              </div> </a
+            ><a
+              class="workshop-card"
+              href="oficinas/oficina-tintas-naturais.html"
+              aria-label="Ver oficina: Pintando a natureza: tintas naturais e consciência ambiental"
+            >
+              <div class="workshop-card-image">
+                <img
+                  src="assets/oficinas/tintas-naturais/foto-001.jpg"
+                  alt="Registro fotográfico da oficina: Pintando a natureza: tintas naturais e consciência ambiental"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="workshop-card-body">
+                <h2>
+                  Pintando a natureza: tintas naturais e consciência ambiental
+                </h2>
+                <p>
+                  Transformar elementos naturais em cores e descobrir que
+                  existem maneiras mais sustentáveis de criar e produzir.
+                </p>
+                <span class="workshop-read"
+                  >Ver oficina <span aria-hidden="true">→</span></span
+                >
+              </div> </a
+            ><a
+              class="workshop-card"
+              href="oficinas/oficina-aula-campo.html"
+              aria-label="Ver oficina: Explorando a relação entre a água, as plantas e o meio ambiente"
+            >
+              <div class="workshop-card-image">
+                <img
+                  src="assets/oficinas/aula-campo-agua-plantas/foto-001.jpg"
+                  alt="Registro fotográfico da oficina: Explorando a relação entre a água, as plantas e o meio ambiente"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="workshop-card-body">
+                <h2>A água, as plantas e o meio ambiente</h2>
+                <p>
+                  Conhecer de perto como a água é essencial para o crescimento
+                  das plantas e para a manutenção da vida.
                 </p>
                 <span class="workshop-read"
                   >Ver oficina <span aria-hidden="true">→</span></span
                 >
               </div>
             </a>
-            
-
-
-
-
           </div>
         </div>
       </section>
@@ -120,12 +230,12 @@
     <footer class="site-footer">
       <div class="container footer-grid">
         <div class="footer-about">
-          <a class="brand footer-brand" href="index.html"
-            ><span class="brand-symbol" aria-hidden="true"></span
-            ><span class="brand-text"
+          <a class="brand footer-brand" href="index.html">
+            <span class="brand-symbol" aria-hidden="true"></span>
+            <span class="brand-text"
               >pequenos guardiões <strong>das águas</strong></span
-            ></a
-          >
+            >
+          </a>
           <p>
             Pequenas descobertas, grandes atitudes para cuidar da água e da
             vida.
@@ -142,8 +252,8 @@
         </div>
       </div>
       <div class="container footer-bottom">
-        <span>© <span data-year></span> Pequenos Guardiões das Águas</span
-        ><span>IFAL · Campus Arapiraca</span>
+        <span>© <span data-year></span> Pequenos Guardiões das Águas</span>
+        <span>IFAL · Campus Arapiraca</span>
       </div>
     </footer>
   </body>
