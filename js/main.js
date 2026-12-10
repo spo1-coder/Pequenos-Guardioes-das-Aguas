@@ -27,13 +27,10 @@ document.addEventListener("DOMContentLoaded", () => {
     const thumbnails = Array.from(
       carousel.querySelectorAll("[data-carousel-thumb]"),
     );
-
     const previous = carousel.querySelector("[data-carousel-prev]");
     const next = carousel.querySelector("[data-carousel-next]");
 
-    if (!mainImage) return;
-
-    if (thumbnails.length === 0) {
+    if (!mainImage || thumbnails.length === 0) {
       if (previous) previous.hidden = true;
       if (next) next.hidden = true;
       return;
@@ -46,7 +43,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
     let currentIndex = 0;
     let timer = null;
-
     const reduceMotion = window.matchMedia(
       "(prefers-reduced-motion: reduce)",
     ).matches;
@@ -54,30 +50,33 @@ document.addEventListener("DOMContentLoaded", () => {
     const showImage = (index) => {
       currentIndex = (index + thumbnails.length) % thumbnails.length;
 
-      const selected = thumbnails[currentIndex].querySelector("img");
+      const selectedButton = thumbnails[currentIndex];
+      const selectedImage = selectedButton.querySelector("img");
 
-      if (!selected) return;
+      if (!selectedImage) return;
 
-      mainImage.src = selected.currentSrc || selected.src;
-      mainImage.alt = selected.alt || `Imagem ${currentIndex + 1}`;
+      mainImage.src = selectedImage.currentSrc || selectedImage.src;
+      mainImage.alt =
+        mainImage.dataset.defaultAlt ||
+        selectedButton.getAttribute("aria-label") ||
+        `Imagem ${currentIndex + 1} da oficina`;
 
       thumbnails.forEach((button, buttonIndex) => {
-        const active = buttonIndex === currentIndex;
-
-        button.classList.toggle("is-active", active);
-        button.setAttribute("aria-pressed", String(active));
+        const isActive = buttonIndex === currentIndex;
+        button.classList.toggle("is-active", isActive);
+        button.setAttribute("aria-pressed", String(isActive));
       });
     };
 
     const stop = () => {
-      if (timer) {
+      if (timer !== null) {
         window.clearInterval(timer);
         timer = null;
       }
     };
 
     const start = () => {
-      if (!hasMultipleImages || reduceMotion || timer) return;
+      if (!hasMultipleImages || reduceMotion || timer !== null) return;
 
       timer = window.setInterval(() => {
         showImage(currentIndex + 1);
@@ -106,9 +105,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     carousel.addEventListener("pointerenter", stop);
     carousel.addEventListener("pointerleave", start);
-
     carousel.addEventListener("focusin", stop);
-
     carousel.addEventListener("focusout", (event) => {
       if (!carousel.contains(event.relatedTarget)) {
         start();
